@@ -39,3 +39,7 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+.next_backup_*/
+.next_check_*/
+.next_deadlock_*/
